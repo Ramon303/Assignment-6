@@ -1,0 +1,86 @@
+cpu_t1_b1 0 median_e2e=309.8us cold=4.6ms
+cpu_t1_b1 1 median_e2e=303.2us cold=2.1ms
+cpu_t1_b1 2 median_e2e=317.8us cold=3.5ms
+cpu_t1_b1 3 median_e2e=304.3us cold=2.2ms
+cpu_t1_b1 4 median_e2e=301.0us cold=1.6ms
+cpu_t1_b64 0 median_e2e=2112.2us cold=2.5ms
+cpu_t1_b64 1 median_e2e=2217.0us cold=5.1ms
+cpu_t1_b64 2 median_e2e=2125.2us cold=7.5ms
+cpu_t1_b64 3 median_e2e=2281.9us cold=2.7ms
+cpu_t1_b64 4 median_e2e=2213.0us cold=3.3ms
+cpu_t1_b256 0 median_e2e=7662.8us cold=8.9ms
+cpu_t1_b256 1 median_e2e=7057.8us cold=5.2ms
+cpu_t1_b256 2 median_e2e=6433.3us cold=5.0ms
+cpu_t1_b256 3 median_e2e=6366.9us cold=5.1ms
+cpu_t1_b256 4 median_e2e=1701.6us cold=3.0ms
+cpu_t4_b1 0 median_e2e=505.4us cold=2.0ms
+cpu_t4_b1 1 median_e2e=500.6us cold=1.8ms
+cpu_t4_b1 2 median_e2e=611.8us cold=1.6ms
+cpu_t4_b1 3 median_e2e=514.9us cold=2.9ms
+cpu_t4_b1 4 median_e2e=541.4us cold=1.8ms
+cpu_t4_b64 0 median_e2e=2541.3us cold=4.3ms
+cpu_t4_b64 1 median_e2e=2381.4us cold=2.6ms
+cpu_t4_b64 2 median_e2e=2357.8us cold=2.7ms
+cpu_t4_b64 3 median_e2e=2424.5us cold=2.5ms
+cpu_t4_b64 4 median_e2e=2279.3us cold=3.8ms
+cpu_t4_b256 0 median_e2e=7054.0us cold=7.2ms
+cpu_t4_b256 1 median_e2e=6824.5us cold=8.4ms
+cpu_t4_b256 2 median_e2e=6670.4us cold=3.8ms
+cpu_t4_b256 3 median_e2e=6906.9us cold=6.3ms
+cpu_t4_b256 4 median_e2e=7247.2us cold=5.4ms
+cpu_t8_b1 0 median_e2e=707.2us cold=2.3ms
+cpu_t8_b1 1 median_e2e=731.2us cold=2.1ms
+cpu_t8_b1 2 median_e2e=707.4us cold=2.4ms
+cpu_t8_b1 3 median_e2e=705.1us cold=1.7ms
+cpu_t8_b1 4 median_e2e=696.1us cold=1.8ms
+cpu_t8_b64 0 median_e2e=1433.3us cold=3.2ms
+cpu_t8_b64 1 median_e2e=2567.4us cold=4.3ms
+cpu_t8_b64 2 median_e2e=1584.6us cold=3.8ms
+cpu_t8_b64 3 median_e2e=2364.5us cold=5.8ms
+cpu_t8_b64 4 median_e2e=2325.0us cold=5.0ms
+cpu_t8_b256 0 median_e2e=5189.2us cold=10.1ms
+cpu_t8_b256 1 median_e2e=6109.2us cold=7.0ms
+cpu_t8_b256 2 median_e2e=4693.5us cold=11.2ms
+cpu_t8_b256 3 median_e2e=7853.3us cold=9.5ms
+cpu_t8_b256 4 median_e2e=7006.2us cold=3.7ms
+cuda_t1_b1 0 median_e2e=1005.6us cold=273.0ms
+cuda_t1_b1 1 median_e2e=1148.3us cold=256.8ms
+cuda_t1_b1 2 median_e2e=1004.4us cold=288.0ms
+cuda_t1_b1 3 median_e2e=1104.1us cold=263.6ms
+cuda_t1_b1 4 median_e2e=1086.5us cold=288.9ms
+cuda_t1_b64 0 median_e2e=1398.5us cold=304.5ms
+cuda_t1_b64 1 median_e2e=1613.8us cold=310.1ms
+cuda_t1_b64 2 median_e2e=1424.7us cold=247.3ms
+cuda_t1_b64 3 median_e2e=1430.7us cold=259.7ms
+cuda_t1_b64 4 median_e2e=1464.5us cold=300.1ms
+cuda_t1_b256 0 median_e2e=2867.0us cold=259.6ms
+cuda_t1_b256 1 median_e2e=2510.2us cold=298.6ms
+cuda_t1_b256 2 median_e2e=2780.3us cold=246.6ms
+cuda_t1_b256 3 median_e2e=2323.3us cold=222.3ms
+cuda_t1_b256 4 median_e2e=2412.3us cold=244.2ms
+| config | batch | metric | median us [95% CI] | p95 us [95% CI] | p99 us [95% CI] |
+|---|---|---|---|---|---|
+| cpu t=1 | 1 | e2e | 307.7 [306.6, 308.7] | 536.8 [524.3, 551.5] | 779.1 [743.8, 827.9] |
+| cpu t=1 | 1 | compute | 231.9 [231.1, 232.6] | 412.3 [403.3, 423.4] | 601.1 [564.1, 660.2] |
+| cpu t=1 | 64 | e2e | 2169.3 [2151.6, 2208.3] | 2715.3 [2646.6, 2881.4] | 3311.9 [3067.5, 3601.2] |
+| cpu t=1 | 64 | compute | 1786.5 [1765.6, 1809.9] | 2315.6 [2240.3, 2447.6] | 2934.4 [2544.2, 3272.6] |
+| cpu t=1 | 256 | e2e | 6704.6 [6579.4, 6830.8] | 8167.6 [8045.0, 8431.5] | 9644.8 [8923.8, 10845.3] |
+| cpu t=1 | 256 | compute | 5629.5 [5547.5, 5724.6] | 6951.7 [6819.7, 7036.7] | 7590.9 [7235.2, 8330.5] |
+| cpu t=4 | 1 | e2e | 534.1 [530.1, 537.8] | 800.4 [771.4, 821.7] | 1451.6 [1306.6, 1871.8] |
+| cpu t=4 | 1 | compute | 450.6 [447.2, 453.2] | 686.7 [670.8, 705.8] | 1374.6 [1100.4, 1540.0] |
+| cpu t=4 | 64 | e2e | 2382.6 [2344.8, 2426.5] | 3462.1 [3122.5, 3793.9] | 7672.9 [4349.2, 10732.0] |
+| cpu t=4 | 64 | compute | 2009.8 [1962.2, 2044.8] | 2967.6 [2729.1, 3158.8] | 5451.6 [3503.3, 6940.3] |
+| cpu t=4 | 256 | e2e | 6991.3 [6796.4, 7159.3] | 9026.1 [8833.8, 9750.6] | 12845.1 [10911.2, 15973.0] |
+| cpu t=4 | 256 | compute | 5701.8 [5545.5, 5900.7] | 7509.9 [7354.4, 7912.5] | 9282.8 [8460.2, 27752.6] |
+| cpu t=8 | 1 | e2e | 708.5 [704.1, 712.2] | 1180.7 [1152.6, 1233.6] | 2497.8 [2055.4, 3196.1] |
+| cpu t=8 | 1 | compute | 610.6 [606.2, 614.8] | 1038.0 [1005.1, 1079.6] | 2381.1 [1929.8, 3095.0] |
+| cpu t=8 | 64 | e2e | 1822.9 [1760.1, 1885.8] | 3547.1 [3394.0, 3799.2] | 4770.0 [4180.1, 5496.2] |
+| cpu t=8 | 64 | compute | 1443.0 [1400.0, 1513.0] | 2937.5 [2737.7, 3138.0] | 3994.6 [3422.1, 4243.0] |
+| cpu t=8 | 256 | e2e | 5907.1 [5638.5, 6250.5] | 9354.3 [9141.8, 9790.3] | 12318.2 [10262.1, 13277.7] |
+| cpu t=8 | 256 | compute | 5059.1 [4605.8, 5393.7] | 8222.1 [7964.3, 8457.8] | 9661.4 [9010.6, 11618.6] |
+| cuda t=1 | 1 | e2e | 1069.2 [1063.0, 1076.7] | 1730.0 [1685.3, 1783.8] | 2435.2 [2319.0, 2629.2] |
+| cuda t=1 | 1 | compute | 869.2 [864.9, 875.0] | 1444.4 [1408.2, 1489.3] | 2071.5 [1939.7, 2252.2] |
+| cuda t=1 | 64 | e2e | 1445.5 [1424.8, 1462.0] | 2035.6 [1933.7, 2139.8] | 2560.8 [2323.9, 2926.1] |
+| cuda t=1 | 64 | compute | 880.9 [856.0, 899.3] | 1378.2 [1309.1, 1554.8] | 1848.3 [1648.2, 3749.7] |
+| cuda t=1 | 256 | e2e | 2593.8 [2549.4, 2653.4] | 3835.6 [3604.8, 4109.0] | 4751.0 [4306.7, 5878.3] |
+| cuda t=1 | 256 | compute | 887.9 [865.5, 915.4] | 1739.1 [1536.1, 1943.7] | 2696.9 [2238.4, 4058.2] |
