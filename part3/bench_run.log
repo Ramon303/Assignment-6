@@ -1,0 +1,327 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+flat cpu_t1_b1 r0 median_e2e=33.7us
+flat cpu_t1_b1 0 median_e2e=69.1us cold=16.1ms
+flat cpu_t4_b1 r0 median_e2e=12.2us
+flat cpu_t4_b1 0 median_e2e=78.3us cold=1.3ms
+flat cpu_t8_b1 r0 median_e2e=46.4us
+flat cpu_t8_b1 0 median_e2e=111.4us cold=2.5ms
+flat gpu_t1_b1 r0 median_e2e=152.1us
+flat cuda_t1_b1 0 median_e2e=461.9us cold=174.5ms
+flat cpu_t1_b1 r1 median_e2e=24.9us
+flat cpu_t1_b1 1 median_e2e=68.2us cold=0.8ms
+flat cpu_t4_b1 r1 median_e2e=10.5us
+flat cpu_t4_b1 1 median_e2e=54.5us cold=0.8ms
+flat cpu_t8_b1 r1 median_e2e=22.7us
+flat cpu_t8_b1 1 median_e2e=68.2us cold=0.7ms
+flat gpu_t1_b1 r1 median_e2e=232.2us
+flat cuda_t1_b1 1 median_e2e=594.9us cold=110.2ms
+flat cpu_t1_b1 r2 median_e2e=33.4us
+flat cpu_t1_b1 2 median_e2e=67.5us cold=0.8ms
+flat cpu_t4_b1 r2 median_e2e=11.7us
+flat cpu_t4_b1 2 median_e2e=93.5us cold=1.8ms
+flat cpu_t8_b1 r2 median_e2e=22.9us
+flat cpu_t8_b1 2 median_e2e=80.9us cold=2.9ms
+flat gpu_t1_b1 r2 median_e2e=138.0us
+flat cuda_t1_b1 2 median_e2e=374.7us cold=105.1ms
+flat cpu_t1_b1 r3 median_e2e=24.7us
+flat cpu_t1_b1 3 median_e2e=65.8us cold=0.8ms
+flat cpu_t4_b1 r3 median_e2e=12.9us
+flat cpu_t4_b1 3 median_e2e=58.1us cold=1.1ms
+flat cpu_t8_b1 r3 median_e2e=17.8us
+flat cpu_t8_b1 3 median_e2e=69.3us cold=0.8ms
+flat gpu_t1_b1 r3 median_e2e=200.4us
+flat cuda_t1_b1 3 median_e2e=362.9us cold=102.1ms
+flat cpu_t1_b1 r4 median_e2e=25.0us
+flat cpu_t1_b1 4 median_e2e=67.4us cold=0.8ms
+flat cpu_t4_b1 r4 median_e2e=18.0us
+flat cpu_t4_b1 4 median_e2e=57.1us cold=2.4ms
+flat cpu_t8_b1 r4 median_e2e=17.3us
+flat cpu_t8_b1 4 median_e2e=66.3us cold=5.9ms
+flat gpu_t1_b1 r4 median_e2e=139.9us
+flat cuda_t1_b1 4 median_e2e=420.8us cold=113.5ms
+flat cpu_t1_b64 r0 median_e2e=1533.2us
+flat cpu_t1_b64 0 median_e2e=471.3us cold=7.1ms
+flat cpu_t4_b64 r0 median_e2e=405.4us
+flat cpu_t4_b64 0 median_e2e=248.6us cold=1.8ms
+flat cpu_t8_b64 r0 median_e2e=624.3us
+flat cpu_t8_b64 0 median_e2e=290.4us cold=3.8ms
+flat gpu_t1_b64 r0 median_e2e=217.3us
+flat cuda_t1_b64 0 median_e2e=609.3us cold=118.6ms
+flat cpu_t1_b64 r1 median_e2e=1563.6us
+flat cpu_t1_b64 1 median_e2e=476.1us cold=1.7ms
+flat cpu_t4_b64 r1 median_e2e=396.3us
+flat cpu_t4_b64 1 median_e2e=257.7us cold=12.8ms
+flat cpu_t8_b64 r1 median_e2e=339.7us
+flat cpu_t8_b64 1 median_e2e=289.5us cold=1.3ms
+flat gpu_t1_b64 r1 median_e2e=237.8us
+flat cuda_t1_b64 1 median_e2e=408.9us cold=125.2ms
+flat cpu_t1_b64 r2 median_e2e=1547.9us
+flat cpu_t1_b64 2 median_e2e=487.7us cold=1.2ms
+flat cpu_t4_b64 r2 median_e2e=433.0us
+flat cpu_t4_b64 2 median_e2e=250.6us cold=1.6ms
+flat cpu_t8_b64 r2 median_e2e=654.5us
+flat cpu_t8_b64 2 median_e2e=307.1us cold=2.2ms
+flat gpu_t1_b64 r2 median_e2e=297.1us
+flat cuda_t1_b64 2 median_e2e=688.4us cold=116.5ms
+flat cpu_t1_b64 r3 median_e2e=1528.0us
+flat cpu_t1_b64 3 median_e2e=493.5us cold=2.0ms
+flat cpu_t4_b64 r3 median_e2e=396.4us
+flat cpu_t4_b64 3 median_e2e=233.7us cold=1.0ms
+flat cpu_t8_b64 r3 median_e2e=628.7us
+flat cpu_t8_b64 3 median_e2e=313.8us cold=3.9ms
+flat gpu_t1_b64 r3 median_e2e=160.6us
+flat cuda_t1_b64 3 median_e2e=407.8us cold=124.9ms
+flat cpu_t1_b64 r4 median_e2e=1542.9us
+flat cpu_t1_b64 4 median_e2e=484.2us cold=1.3ms
+flat cpu_t4_b64 r4 median_e2e=407.3us
+flat cpu_t4_b64 4 median_e2e=250.3us cold=2.6ms
+flat cpu_t8_b64 r4 median_e2e=617.3us
+flat cpu_t8_b64 4 median_e2e=328.8us cold=1.5ms
+flat gpu_t1_b64 r4 median_e2e=265.9us
+flat cuda_t1_b64 4 median_e2e=681.8us cold=102.6ms
+flat cpu_t1_b256 r0 median_e2e=6237.6us
+flat cpu_t1_b256 0 median_e2e=1965.0us cold=5.6ms
+flat cpu_t4_b256 r0 median_e2e=1568.8us
+flat cpu_t4_b256 0 median_e2e=1098.4us cold=3.7ms
+flat cpu_t8_b256 r0 median_e2e=1160.0us
+flat cpu_t8_b256 0 median_e2e=1217.2us cold=9.2ms
+flat gpu_t1_b256 r0 median_e2e=326.4us
+flat cuda_t1_b256 0 median_e2e=1049.1us cold=97.0ms
+flat cpu_t1_b256 r1 median_e2e=6228.1us
+flat cpu_t1_b256 1 median_e2e=2106.2us cold=4.2ms
+flat cpu_t4_b256 r1 median_e2e=1572.3us
+flat cpu_t4_b256 1 median_e2e=1026.9us cold=4.2ms
+flat cpu_t8_b256 r1 median_e2e=1120.3us
+flat cpu_t8_b256 1 median_e2e=1147.4us cold=6.7ms
+flat gpu_t1_b256 r1 median_e2e=320.3us
+flat cuda_t1_b256 1 median_e2e=956.3us cold=111.8ms
+flat cpu_t1_b256 r2 median_e2e=6170.7us
+flat cpu_t1_b256 2 median_e2e=1992.4us cold=3.2ms
+flat cpu_t4_b256 r2 median_e2e=1570.5us
+flat cpu_t4_b256 2 median_e2e=1137.7us cold=12.4ms
+flat cpu_t8_b256 r2 median_e2e=1306.6us
+flat cpu_t8_b256 2 median_e2e=1053.9us cold=12.4ms
+flat gpu_t1_b256 r2 median_e2e=385.8us
+flat cuda_t1_b256 2 median_e2e=739.6us cold=126.0ms
+flat cpu_t1_b256 r3 median_e2e=6097.8us
+flat cpu_t1_b256 3 median_e2e=2031.2us cold=3.2ms
+flat cpu_t4_b256 r3 median_e2e=1992.7us
+flat cpu_t4_b256 3 median_e2e=1050.0us cold=3.0ms
+flat cpu_t8_b256 r3 median_e2e=1170.8us
+flat cpu_t8_b256 3 median_e2e=1105.8us cold=8.5ms
+flat gpu_t1_b256 r3 median_e2e=246.0us
+flat cuda_t1_b256 3 median_e2e=768.4us cold=99.9ms
+flat cpu_t1_b256 r4 median_e2e=6227.6us
+flat cpu_t1_b256 4 median_e2e=2021.0us cold=4.4ms
+flat cpu_t4_b256 r4 median_e2e=1559.3us
+flat cpu_t4_b256 4 median_e2e=1847.4us cold=6.7ms
+flat cpu_t8_b256 r4 median_e2e=1160.8us
+flat cpu_t8_b256 4 median_e2e=1362.6us cold=11.7ms
+flat gpu_t1_b256 r4 median_e2e=244.8us
+flat cuda_t1_b256 4 median_e2e=724.3us cold=141.4ms
+hier cpu_t1_b1 r0 median_e2e=14.8us
+hier cpu_t1_b1 0 median_e2e=97.8us cold=2.1ms
+hier cpu_t4_b1 r0 median_e2e=20.0us
+hier cpu_t4_b1 0 median_e2e=201.5us cold=2.3ms
+hier cpu_t8_b1 r0 median_e2e=24.6us
+hier cpu_t8_b1 0 median_e2e=146.1us cold=1.9ms
+hier gpu_t1_b1 r0 median_e2e=283.0us
+hier cuda_t1_b1 0 median_e2e=669.8us cold=111.8ms
+hier cpu_t1_b1 r1 median_e2e=13.3us
+hier cpu_t1_b1 1 median_e2e=100.4us cold=1.4ms
+hier cpu_t4_b1 r1 median_e2e=10.9us
+hier cpu_t4_b1 1 median_e2e=168.7us cold=4.4ms
+hier cpu_t8_b1 r1 median_e2e=11.7us
+hier cpu_t8_b1 1 median_e2e=165.8us cold=3.5ms
+hier gpu_t1_b1 r1 median_e2e=280.8us
+hier cuda_t1_b1 1 median_e2e=697.3us cold=119.6ms
+hier cpu_t1_b1 r2 median_e2e=15.8us
+hier cpu_t1_b1 2 median_e2e=100.5us cold=1.1ms
+hier cpu_t4_b1 r2 median_e2e=8.6us
+hier cpu_t4_b1 2 median_e2e=131.2us cold=4.5ms
+hier cpu_t8_b1 r2 median_e2e=22.8us
+hier cpu_t8_b1 2 median_e2e=149.7us cold=3.9ms
+hier gpu_t1_b1 r2 median_e2e=345.7us
+hier cuda_t1_b1 2 median_e2e=805.8us cold=100.6ms
+hier cpu_t1_b1 r3 median_e2e=13.6us
+hier cpu_t1_b1 3 median_e2e=103.9us cold=0.8ms
+hier cpu_t4_b1 r3 median_e2e=9.6us
+hier cpu_t4_b1 3 median_e2e=115.9us cold=1.4ms
+hier cpu_t8_b1 r3 median_e2e=16.4us
+hier cpu_t8_b1 3 median_e2e=147.9us cold=3.3ms
+hier gpu_t1_b1 r3 median_e2e=377.2us
+hier cuda_t1_b1 3 median_e2e=757.1us cold=91.7ms
+hier cpu_t1_b1 r4 median_e2e=12.9us
+hier cpu_t1_b1 4 median_e2e=96.4us cold=0.8ms
+hier cpu_t4_b1 r4 median_e2e=8.8us
+hier cpu_t4_b1 4 median_e2e=135.1us cold=0.9ms
+hier cpu_t8_b1 r4 median_e2e=17.1us
+hier cpu_t8_b1 4 median_e2e=135.4us cold=1.0ms
+hier gpu_t1_b1 r4 median_e2e=361.1us
+hier cuda_t1_b1 4 median_e2e=738.9us cold=132.6ms
+hier cpu_t1_b64 r0 median_e2e=12822.9us
+hier cpu_t1_b64 0 median_e2e=5801.4us cold=37.1ms
+hier cpu_t4_b64 r0 median_e2e=3207.3us
+hier cpu_t4_b64 0 median_e2e=2722.5us cold=7.8ms
+hier cpu_t8_b64 r0 median_e2e=2542.6us
+hier cpu_t8_b64 0 median_e2e=1692.4us cold=24.9ms
+hier gpu_t1_b64 r0 median_e2e=1117.4us
+hier cuda_t1_b64 0 median_e2e=2067.6us cold=328.0ms
+hier cpu_t1_b64 r1 median_e2e=12745.5us
+hier cpu_t1_b64 1 median_e2e=5630.6us cold=11.7ms
+hier cpu_t4_b64 r1 median_e2e=3229.2us
+hier cpu_t4_b64 1 median_e2e=1779.5us cold=6.9ms
+hier cpu_t8_b64 r1 median_e2e=2653.9us
+hier cpu_t8_b64 1 median_e2e=2069.6us cold=20.9ms
+hier gpu_t1_b64 r1 median_e2e=923.3us
+hier cuda_t1_b64 1 median_e2e=2695.8us cold=316.9ms
+hier cpu_t1_b64 r2 median_e2e=12401.6us
+hier cpu_t1_b64 2 median_e2e=4672.8us cold=12.9ms
+hier cpu_t4_b64 r2 median_e2e=3304.7us
+hier cpu_t4_b64 2 median_e2e=2454.0us cold=6.3ms
+hier cpu_t8_b64 r2 median_e2e=2658.6us
+hier cpu_t8_b64 2 median_e2e=2288.9us cold=22.8ms
+hier gpu_t1_b64 r2 median_e2e=1078.5us
+hier cuda_t1_b64 2 median_e2e=1724.9us cold=278.5ms
+hier cpu_t1_b64 r3 median_e2e=12512.2us
+hier cpu_t1_b64 3 median_e2e=5714.7us cold=8.8ms
+hier cpu_t4_b64 r3 median_e2e=3214.4us
+hier cpu_t4_b64 3 median_e2e=2281.6us cold=7.0ms
+hier cpu_t8_b64 r3 median_e2e=2529.1us
+hier cpu_t8_b64 3 median_e2e=2652.0us cold=24.3ms
+hier gpu_t1_b64 r3 median_e2e=1119.9us
+hier cuda_t1_b64 3 median_e2e=1505.9us cold=266.6ms
+hier cpu_t1_b64 r4 median_e2e=12991.2us
+hier cpu_t1_b64 4 median_e2e=5674.7us cold=16.2ms
+hier cpu_t4_b64 r4 median_e2e=3360.7us
+hier cpu_t4_b64 4 median_e2e=2337.2us cold=19.3ms
+hier cpu_t8_b64 r4 median_e2e=2535.2us
+hier cpu_t8_b64 4 median_e2e=2527.6us cold=23.1ms
+hier gpu_t1_b64 r4 median_e2e=1057.3us
+hier cuda_t1_b64 4 median_e2e=2607.1us cold=297.0ms
+hier cpu_t1_b256 r0 median_e2e=50635.4us
+hier cpu_t1_b256 0 median_e2e=20835.7us cold=39.7ms
+hier cpu_t4_b256 r0 median_e2e=12742.6us
+hier cpu_t4_b256 0 median_e2e=6788.2us cold=16.9ms
+hier cpu_t8_b256 r0 median_e2e=9729.0us
+hier cpu_t8_b256 0 median_e2e=4982.9us cold=35.7ms
+hier gpu_t1_b256 r0 median_e2e=1029.9us
+hier cuda_t1_b256 0 median_e2e=2504.6us cold=293.2ms
+hier cpu_t1_b256 r1 median_e2e=48819.7us
+hier cpu_t1_b256 1 median_e2e=21842.4us cold=28.2ms
+hier cpu_t4_b256 r1 median_e2e=12390.3us
+hier cpu_t4_b256 1 median_e2e=5345.4us cold=20.6ms
+hier cpu_t8_b256 r1 median_e2e=11100.5us
+hier cpu_t8_b256 1 median_e2e=4689.3us cold=43.3ms
+hier gpu_t1_b256 r1 median_e2e=950.9us
+hier cuda_t1_b256 1 median_e2e=2427.1us cold=271.7ms
+hier cpu_t1_b256 r2 median_e2e=48035.5us
+hier cpu_t1_b256 2 median_e2e=20398.3us cold=34.1ms
+hier cpu_t4_b256 r2 median_e2e=12415.9us
+hier cpu_t4_b256 2 median_e2e=7238.9us cold=12.7ms
+hier cpu_t8_b256 r2 median_e2e=9137.5us
+hier cpu_t8_b256 2 median_e2e=5278.2us cold=43.1ms
+hier gpu_t1_b256 r2 median_e2e=963.7us
+hier cuda_t1_b256 2 median_e2e=2436.2us cold=292.3ms
+hier cpu_t1_b256 r3 median_e2e=49195.5us
+hier cpu_t1_b256 3 median_e2e=20539.6us cold=26.6ms
+hier cpu_t4_b256 r3 median_e2e=12676.8us
+hier cpu_t4_b256 3 median_e2e=7200.7us cold=46.2ms
+hier cpu_t8_b256 r3 median_e2e=10851.0us
+hier cpu_t8_b256 3 median_e2e=4929.1us cold=33.5ms
+hier gpu_t1_b256 r3 median_e2e=1322.0us
+hier cuda_t1_b256 3 median_e2e=2301.4us cold=297.7ms
+hier cpu_t1_b256 r4 median_e2e=48096.8us
+hier cpu_t1_b256 4 median_e2e=18066.0us cold=26.6ms
+hier cpu_t4_b256 r4 median_e2e=12245.1us
+hier cpu_t4_b256 4 median_e2e=5551.3us cold=13.8ms
+hier cpu_t8_b256 r4 median_e2e=10842.1us
+hier cpu_t8_b256 4 median_e2e=6307.2us cold=40.7ms
+hier gpu_t1_b256 r4 median_e2e=885.3us
+hier cuda_t1_b256 4 median_e2e=3043.9us cold=276.5ms
+mpi cpu_t1_b1_P1 r0 median_e2e=12.9us load_s=0.04
+mpi gpu_t1_b1_P1 r0 median_e2e=249.1us load_s=0.30
+mpi-torch cpu_t1_b1_P1 r 0 median 103.09050003343145
+mpi-torch gpu_t1_b1_P1 r 0 median 456.19550007813814
+mpi cpu_t1_b1_P2 r0 median_e2e=15.6us load_s=0.01
+mpi gpu_t1_b1_P2 r0 median_e2e=422.1us load_s=0.29
+mpi-torch cpu_t1_b1_P2 r 0 median 258.2414999778848
+mpi-torch gpu_t1_b1_P2 r 0 median 1184.0744998607988
+mpi cpu_t1_b1_P4 r0 median_e2e=5675.3us load_s=0.02
+mpi gpu_t1_b1_P4 r0 median_e2e=5713.4us load_s=0.40
+mpi-torch cpu_t1_b1_P4 r 0 median 5674.453499977972
+mpi-torch gpu_t1_b1_P4 r 0 median 6232.3685000365
+mpi cpu_t1_b1_P1 r1 median_e2e=13.0us load_s=0.03
+mpi gpu_t1_b1_P1 r1 median_e2e=320.0us load_s=0.28
+mpi-torch cpu_t1_b1_P1 r 1 median 110.38499997084728
+mpi-torch gpu_t1_b1_P1 r 1 median 488.652499939235
+mpi cpu_t1_b1_P2 r1 median_e2e=10.8us load_s=0.01
+mpi gpu_t1_b1_P2 r1 median_e2e=501.8us load_s=0.20
+mpi-torch cpu_t1_b1_P2 r 1 median 290.74700000819576
+mpi-torch gpu_t1_b1_P2 r 1 median 917.0995000431503
+mpi cpu_t1_b1_P4 r1 median_e2e=6932.0us load_s=0.01
+mpi gpu_t1_b1_P4 r1 median_e2e=6996.9us load_s=0.41
+mpi-torch cpu_t1_b1_P4 r 1 median 6809.622000105264
+mpi-torch gpu_t1_b1_P4 r 1 median 7675.651499994274
+mpi cpu_t1_b1_P1 r2 median_e2e=12.8us load_s=0.05
+mpi gpu_t1_b1_P1 r2 median_e2e=285.8us load_s=0.39
+mpi-torch cpu_t1_b1_P1 r 2 median 125.87349999648723
+mpi-torch gpu_t1_b1_P1 r 2 median 687.3009999708302
+mpi cpu_t1_b1_P2 r2 median_e2e=16.7us load_s=0.01
+mpi gpu_t1_b1_P2 r2 median_e2e=408.5us load_s=0.19
+mpi-torch cpu_t1_b1_P2 r 2 median 316.1239999371901
+mpi-torch gpu_t1_b1_P2 r 2 median 1177.6449999842953
+mpi cpu_t1_b1_P4 r2 median_e2e=6990.9us load_s=0.02
+mpi gpu_t1_b1_P4 r2 median_e2e=7376.8us load_s=0.42
+mpi-torch cpu_t1_b1_P4 r 2 median 7337.8334998324135
+mpi-torch gpu_t1_b1_P4 r 2 median 6962.609500078543
+mpi cpu_t1_b1_P1 r3 median_e2e=13.6us load_s=0.04
+mpi gpu_t1_b1_P1 r3 median_e2e=268.5us load_s=0.34
+mpi-torch cpu_t1_b1_P1 r 3 median 109.03250006322196
+mpi-torch gpu_t1_b1_P1 r 3 median 566.0069999748885
+mpi cpu_t1_b1_P2 r3 median_e2e=16.0us load_s=0.01
+mpi gpu_t1_b1_P2 r3 median_e2e=489.9us load_s=0.27
+mpi-torch cpu_t1_b1_P2 r 3 median 249.347999897509
+mpi-torch gpu_t1_b1_P2 r 3 median 1186.506999829362
+mpi cpu_t1_b1_P4 r3 median_e2e=6965.8us load_s=0.01
+mpi gpu_t1_b1_P4 r3 median_e2e=6360.3us load_s=0.30
+mpi-torch cpu_t1_b1_P4 r 3 median 7400.055500056624
+mpi-torch gpu_t1_b1_P4 r 3 median 6628.752999972676
+mpi cpu_t1_b1_P1 r4 median_e2e=12.9us load_s=0.35
+mpi gpu_t1_b1_P1 r4 median_e2e=255.8us load_s=0.40
+mpi-torch cpu_t1_b1_P1 r 4 median 113.12849994737917
+mpi-torch gpu_t1_b1_P1 r 4 median 738.6680000536217
+mpi cpu_t1_b1_P2 r4 median_e2e=16.2us load_s=0.01
+mpi gpu_t1_b1_P2 r4 median_e2e=414.5us load_s=0.20
+mpi-torch cpu_t1_b1_P2 r 4 median 269.39750000565255
+mpi-torch gpu_t1_b1_P2 r 4 median 1130.5099999390222
+mpi cpu_t1_b1_P4 r4 median_e2e=7400.9us load_s=0.03
+mpi gpu_t1_b1_P4 r4 median_e2e=7393.0us load_s=0.45
+mpi-torch cpu_t1_b1_P4 r 4 median 6460.037499891769
+mpi-torch gpu_t1_b1_P4 r 4 median 5892.397500019797
+mpi cpu_t1_b256_P1 r0 median_e2e=48619.8us load_s=0.04
+mpi gpu_t1_b256_P1 r0 median_e2e=932.9us load_s=0.37
+mpi-torch cpu_t1_b256_P1 r 0 median 21622.296500140692
+mpi-torch gpu_t1_b256_P1 r 0 median 2395.598500129381
+mpi cpu_t1_b256_P2 r0 median_e2e=48646.3us load_s=0.04
+mpi gpu_t1_b256_P2 r0 median_e2e=1492.2us load_s=0.27
+mpi-torch cpu_t1_b256_P2 r 0 median 18126.840500030994
+mpi-torch gpu_t1_b256_P2 r 0 median 4393.665499947019
+mpi cpu_t1_b256_P4 r0 median_e2e=98515.3us load_s=0.03
+mpi gpu_t1_b256_P4 r0 median_e2e=7970.2us load_s=0.54
+mpi-torch cpu_t1_b256_P4 r 0 median 27997.190500059332
+time="2026-12-02T14:06:55-06:00" level=error msg="error waiting for container: unexpected EOF"

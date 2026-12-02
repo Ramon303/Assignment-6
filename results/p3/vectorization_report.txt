@@ -1,0 +1,91 @@
+In file included from cpu_backend.cpp:5:
+backend.h:13:20: warning: 'NET_FILE' defined but not used [-Wunused-variable]
+   13 | static const char* NET_FILE[NNETS] = {"flat", "router", "spec_upper", "spec_lower", "spec_foot"};
+      |                    ^~~~~~~~
+cpu_backend.cpp:26:9: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:27:65: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:94:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:56:51: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:56:51: optimized: loop vectorized using 16 byte vectors
+cpu_backend.cpp:51:52: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:51:52: optimized: loop vectorized using 16 byte vectors
+cpu_backend.cpp:40:27: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:40:27: optimized: loop vectorized using 16 byte vectors
+cpu_backend.cpp:69:27: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:69:27: optimized:  loop versioned for vectorization because of possible aliasing
+cpu_backend.cpp:69:27: optimized: loop vectorized using 16 byte vectors
+cpu_backend.cpp:95:52: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:95:52: optimized: loop vectorized using 16 byte vectors
+cpu_backend.cpp:14:9: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:15:65: optimized: loop vectorized using 32 byte vectors
+cpu_backend.cpp:22:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:22:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:62:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:62:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:35:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:22:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:22:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:62:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:62:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:35:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:22:9: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:22:9: optimized: basic block part vectorized using 32 byte vectors
+backend.h:28:8: optimized: basic block part vectorized using 32 byte vectors
+backend.h:28:8: optimized: basic block part vectorized using 32 byte vectors
+backend.h:28:8: optimized: basic block part vectorized using 32 byte vectors
+backend.h:28:8: optimized: basic block part vectorized using 32 byte vectors
+backend.h:28:8: optimized: basic block part vectorized using 32 byte vectors
+cpu_backend.cpp:80:34: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:16: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:16: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:16: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:16: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:16: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/vector.tcc:502:30: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 16 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 16 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 16 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_algobase.h:923:22: optimized: loop vectorized using 16 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:111:13: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/vector.tcc:502:30: optimized: basic block part vectorized using 32 byte vectors
+backend.h:28:8: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:16: optimized: basic block part vectorized using 32 byte vectors
+backend.h:56:98: optimized: basic block part vectorized using 32 byte vectors
+backend.h:56:98: optimized: basic block part vectorized using 32 byte vectors
+backend.h:56:98: optimized: basic block part vectorized using 32 byte vectors
+backend.h:39:61: optimized: basic block part vectorized using 32 byte vectors
+backend.h:39:61: optimized: basic block part vectorized using 32 byte vectors
+backend.h:44:11: optimized: basic block part vectorized using 32 byte vectors
+backend.h:48:56: optimized: basic block part vectorized using 32 byte vectors
+backend.h:48:56: optimized: basic block part vectorized using 32 byte vectors
+backend.h:48:56: optimized: basic block part vectorized using 32 byte vectors
+backend.h:44:11: optimized: basic block part vectorized using 32 byte vectors
+backend.h:44:74: optimized: basic block part vectorized using 32 byte vectors
+backend.h:48:56: optimized: basic block part vectorized using 32 byte vectors
+backend.h:48:56: optimized: basic block part vectorized using 32 byte vectors
+backend.h:48:56: optimized: basic block part vectorized using 32 byte vectors
+backend.h:39:61: optimized: basic block part vectorized using 32 byte vectors
+backend.h:39:61: optimized: basic block part vectorized using 32 byte vectors
+backend.h:39:61: optimized: basic block part vectorized using 32 byte vectors
+backend.h:39:61: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:111:13: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:111:13: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:98:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:361:25: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:111:13: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:111:13: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:111:13: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/11/bits/stl_vector.h:111:13: optimized: basic block part vectorized using 32 byte vectors
+backend.h:28:8: optimized: basic block part vectorized using 32 byte vectors

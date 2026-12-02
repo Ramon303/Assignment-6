@@ -1,0 +1,133 @@
+{
+ "tolerance": {
+  "atol": 0.0001,
+  "rtol": 0.001
+ },
+ "results": {
+  "cpu": {
+   "logits_flat": [
+    1.33514404296875e-05,
+    0.0001495938195148483,
+    true
+   ],
+   "logits_router": [
+    7.62939453125e-06,
+    0.00010331212979508564,
+    true
+   ],
+   "logits_spec_upper": [
+    2.86102294921875e-06,
+    0.00011099035327788442,
+    true
+   ],
+   "logits_spec_lower": [
+    2.86102294921875e-06,
+    0.00047963010729290545,
+    true
+   ],
+   "logits_spec_foot": [
+    4.76837158203125e-06,
+    0.00010671480413293466,
+    true
+   ],
+   "act1_flat": [
+    7.867813110351562e-06,
+    0.003889149986207485,
+    true
+   ],
+   "act1_upper(conv+relu+pool)": [
+    0.0,
+    0.0,
+    true
+   ],
+   "pred_flat_mismatches_vs_pytorch": 0,
+   "pred_hier_chunked_mismatches_vs_pytorch": 0,
+   "pred_hier_sorted_homogeneous_batches_mismatches": 0,
+   "test_acc_flat": 0.8919,
+   "test_acc_hier": 0.9022
+  },
+  "gpu": {
+   "logits_flat": [
+    1.1444091796875e-05,
+    8.499648538418114e-05,
+    true
+   ],
+   "logits_router": [
+    5.7220458984375e-06,
+    0.0001836660085245967,
+    true
+   ],
+   "logits_spec_upper": [
+    2.7418136596679688e-06,
+    0.00010069018026115373,
+    true
+   ],
+   "logits_spec_lower": [
+    1.9073486328125e-06,
+    0.000326508772559464,
+    true
+   ],
+   "logits_spec_foot": [
+    3.814697265625e-06,
+    0.00020219646103214473,
+    true
+   ],
+   "act1_flat": [
+    1.0013580322265625e-05,
+    0.0036399723030626774,
+    true
+   ],
+   "act1_upper(conv+relu+pool)": [
+    3.5762786865234375e-07,
+    0.020547090098261833,
+    true
+   ],
+   "pred_flat_mismatches_vs_pytorch": 0,
+   "pred_hier_chunked_mismatches_vs_pytorch": 0,
+   "pred_hier_sorted_homogeneous_batches_mismatches": 0,
+   "test_acc_flat": 0.8919,
+   "test_acc_hier": 0.9022
+  },
+  "mpi_cpu_t1_b1_P1_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  },
+  "mpi_cpu_t1_b1_P2_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  },
+  "mpi_cpu_t1_b1_P3_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  },
+  "mpi_cpu_t1_b1_P4_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  },
+  "mpi_gpu_t1_b1_P1_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  },
+  "mpi_gpu_t1_b1_P2_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  },
+  "mpi_gpu_t1_b1_P3_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  },
+  "mpi_gpu_t1_b1_P4_hier_pred.i32": {
+   "mismatches_vs_pytorch": 0,
+   "n": 10000,
+   "test_acc": 0.9022
+  }
+ },
+ "all_pass": true
+}

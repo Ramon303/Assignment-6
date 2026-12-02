@@ -8,7 +8,7 @@ from common import *
 ap = argparse.ArgumentParser()
 ap.add_argument("--device", default="cpu"); ap.add_argument("--threads", type=int, default=1)
 ap.add_argument("--batch", type=int, default=1); ap.add_argument("--rep", type=int, default=0)
-ap.add_argument("--tf32", action="store_true"); ap.add_argument("--model", default="flat", choices=["flat", "hier"])
+ap.add_argument("--tf32", action="store_true"); ap.add_argument("--out", default=os.path.join(RESULTS, "raw")); ap.add_argument("--model", default="flat", choices=["flat", "hier"])
 a = ap.parse_args()
 torch.set_num_threads(a.threads)
 torch.backends.cuda.matmul.allow_tf32 = a.tf32
@@ -71,14 +71,14 @@ for i in range(WARM + N):
         e2e.append((t1 - t0) * 1e6); comp.append(c)
 
 tag = f"{a.device}_t{a.threads}_b{a.batch}{'_tf32' if a.tf32 else ''}"
-out = os.path.join(RESULTS, "raw", f"{a.model}_{tag}_r{a.rep}.csv")
+out = os.path.join(a.out, f"{a.model}_{tag}_r{a.rep}.csv")
 os.makedirs(os.path.dirname(out), exist_ok=True)
 with open(out, "w", newline="") as f:
     w = csv.writer(f); w.writerow(["req", "e2e_us", "compute_us"])
     for i, (x, c) in enumerate(zip(e2e, comp)): w.writerow([i, f"{x:.2f}", f"{c:.2f}"])
 import psutil
 mem = {"load_s": load_s, "cold_first_request_s": cold,
-       "peak_working_set_bytes_process": psutil.Process().memory_info().peak_wset}
+       "peak_rss_bytes_process": getattr(psutil.Process().memory_info(), "peak_wset", None) or __import__("resource").getrusage(0).ru_maxrss * 1024}
 if cuda: mem["peak_cuda_allocated_bytes"] = torch.cuda.max_memory_allocated()
 json.dump(mem, open(out[:-4] + "_mem.json", "w"))
 print(a.model, tag, a.rep, f"median_e2e={np.median(e2e):.1f}us cold={cold*1e3:.1f}ms")
