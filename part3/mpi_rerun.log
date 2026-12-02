@@ -1,0 +1,916 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P1 r0 median_e2e=13.1us load_s=0.15
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P1 r0 median_e2e=261.2us load_s=0.45
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b1_P1 r 0 median 130.30950003667385
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch gpu_t1_b1_P1 r 0 median 724.3544998800644
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P2 r0 median_e2e=15.4us load_s=0.01
+[f1819b2ce039:00066] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00066] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P2 r0 median_e2e=448.5us load_s=0.23
+[f1819b2ce039:00076] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00076] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b1_P2 r 0 median 235.8364999963669
+[f1819b2ce039:00094] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00094] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00106] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00106] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P2 r 0 median 1152.8549998729432
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P4 r0 median_e2e=15.8us load_s=0.01
+[f1819b2ce039:00126] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00126] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P4 r0 median_e2e=473.9us load_s=0.27
+[f1819b2ce039:00142] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00142] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00174] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00174] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P4 r 0 median 490.0845001429843
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00194] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00194] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P4 r 0 median 1491.1245000348572
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P1 r1 median_e2e=13.2us load_s=0.05
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P1 r1 median_e2e=378.9us load_s=0.32
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b1_P1 r 1 median 115.82550018829352
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch gpu_t1_b1_P1 r 1 median 740.7279999824823
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P2 r1 median_e2e=15.5us load_s=0.01
+[f1819b2ce039:00268] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00268] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P2 r1 median_e2e=380.4us load_s=0.34
+[f1819b2ce039:00278] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00278] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b1_P2 r 1 median 385.5555000882305
+[f1819b2ce039:00296] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00296] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00308] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00308] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P2 r 1 median 1195.607999989079
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P4 r1 median_e2e=17.7us load_s=0.01
+[f1819b2ce039:00328] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00328] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P4 r1 median_e2e=472.5us load_s=0.22
+[f1819b2ce039:00344] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00344] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00376] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00376] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P4 r 1 median 299.44149991933955
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00396] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00396] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P4 r 1 median 1477.0280001812353
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P1 r2 median_e2e=13.6us load_s=0.04
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P1 r2 median_e2e=275.9us load_s=0.24
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b1_P1 r 2 median 104.23649996482709
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch gpu_t1_b1_P1 r 2 median 694.0005000615201
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P2 r2 median_e2e=16.0us load_s=0.02
+[f1819b2ce039:00470] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00470] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P2 r2 median_e2e=443.6us load_s=0.21
+[f1819b2ce039:00480] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00480] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00498] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00498] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P2 r 2 median 246.77999977029685
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00510] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00510] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P2 r 2 median 1102.9660001895536
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P4 r2 median_e2e=17.0us load_s=0.02
+[f1819b2ce039:00530] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00530] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P4 r2 median_e2e=439.3us load_s=0.24
+[f1819b2ce039:00546] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00546] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00578] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00578] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P4 r 2 median 381.6334999555693
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00598] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00598] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P4 r 2 median 1752.9284998545336
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P1 r3 median_e2e=13.3us load_s=0.04
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P1 r3 median_e2e=337.3us load_s=0.50
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b1_P1 r 3 median 109.61399993902887
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch gpu_t1_b1_P1 r 3 median 706.0535001528478
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P2 r3 median_e2e=17.6us load_s=0.02
+[f1819b2ce039:00672] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00672] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P2 r3 median_e2e=457.9us load_s=0.18
+[f1819b2ce039:00682] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00682] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00700] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00700] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P2 r 3 median 352.48350013716845
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00712] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00712] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P2 r 3 median 1392.9160002135177
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P4 r3 median_e2e=39.3us load_s=0.01
+[f1819b2ce039:00732] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00732] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P4 r3 median_e2e=500.8us load_s=0.34
+[f1819b2ce039:00748] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00748] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00780] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00780] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P4 r 3 median 436.2959998616134
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00800] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00800] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P4 r 3 median 1959.4824998421245
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P1 r4 median_e2e=17.5us load_s=0.13
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P1 r4 median_e2e=262.4us load_s=0.46
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b1_P1 r 4 median 105.83850007606088
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch gpu_t1_b1_P1 r 4 median 681.1400000970025
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P2 r4 median_e2e=20.3us load_s=0.01
+[f1819b2ce039:00874] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00874] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P2 r4 median_e2e=439.1us load_s=0.25
+[f1819b2ce039:00884] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00884] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00902] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00902] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P2 r 4 median 379.36650005576666
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00914] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00914] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P2 r 4 median 1195.5499999203312
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b1_P4 r4 median_e2e=22.0us load_s=0.02
+[f1819b2ce039:00934] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00934] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b1_P4 r4 median_e2e=481.8us load_s=0.30
+[f1819b2ce039:00950] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00950] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:00982] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:00982] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b1_P4 r 4 median 348.8140000627027
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:01002] 3 more processes have sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:01002] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch gpu_t1_b1_P4 r 4 median 1642.368499915392
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi cpu_t1_b256_P1 r0 median_e2e=48854.8us load_s=0.13
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b256_P1 r0 median_e2e=1427.9us load_s=0.36
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch cpu_t1_b256_P1 r 0 median 16430.550999984916
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi-torch gpu_t1_b256_P1 r 0 median 3251.01449993781
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_cpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:01076] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:01076] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi cpu_t1_b256_P2 r0 median_e2e=50274.5us load_s=0.02
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  ./cpp/mpi_gpu
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+mpi gpu_t1_b256_P2 r0 median_e2e=1168.9us load_s=0.21
+[f1819b2ce039:01086] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:01086] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
+[f1819b2ce039:01104] 1 more process has sent help message help-orte-odls-default.txt / memory not bound
+[f1819b2ce039:01104] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+mpi-torch cpu_t1_b256_P2 r 0 median 18549.25599991475
+--------------------------------------------------------------------------
+WARNING: Open MPI tried to bind a process but failed.  This is a
+warning only; your job will continue, though performance may
+be degraded.
+
+  Local host:        f1819b2ce039
+  Application name:  /usr/bin/python3
+  Error message:     failed to bind memory
+  Location:          ../../../../../../orte/mca/rtc/hwloc/rtc_hwloc.c:447
+
+--------------------------------------------------------------------------
