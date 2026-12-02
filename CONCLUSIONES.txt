@@ -1,0 +1,102 @@
+CONCLUSIONES DEL PROYECTO
+Parallel Fashion Intelligence Challenge (TC2038, Capitulo 6)
+
+Fuentes de los numeros: results/flat_accuracy.json, results/hier_accuracy.json, results/flat_latency.md,
+results/hier_latency.md, results/p3/results_p3.md, results/p3/kernel_ablation.csv, results/p3/verify/correctness.json.
+Todos los intervalos son bootstrap al 95%, remuestreando peticiones dentro de cada corrida (5 corridas, cada una en un proceso nuevo).
+Una diferencia solo se declara real si su intervalo excluye 1.
+
+1. CORRECCION (lo primero, porque un resultado rapido pero incorrecto no cuenta)
+- Los backends propios (CPU con OpenMP+SIMD, GPU con cuDNN/cuBLAS/kernels CUDA) cargan los mismos checkpoints que PyTorch.
+- Error maximo contra PyTorch en logits: absoluto <= 1.3e-5 y relativo <= 4.8e-4 (tolerancia usada: atol 1e-4, rtol 1e-3, porque el orden de
+  suma en FP32 cambia con SIMD y GEMM). Las activaciones de la primera capa tambien coinciden
+  dentro de la tolerancia (error absoluto <= 1e-5; el relativo llega a 3.9e-3 solo sobre valores cercanos a cero).
+- Predicciones: 0 diferencias frente a PyTorch para el modelo plano y para la jerarquia (CPU y GPU), con lotes de tamanos variados
+  (1, 2, 3, 7, 37, 64, 100, 128, 255, 256) y con lotes homogeneos donde la mayoria de los grupos queda vacia.
+- MPI (1 a 4 rangos, CPU y GPU, y la version mpi4py): cada muestra vuelve exactamente una vez y en orden; 0 diferencias.
+
+2. PRECISION
+- Modelo plano (MLP 784-256-128-10, 235,146 parametros): exactitud en test 0.8919, macro-F1 0.8920.
+- Jerarquia (router + 3 especialistas, 231,597 parametros en total): exactitud en test 0.9022, macro-F1 0.9024.
+  Router: 0.9745. Con rutas verdaderas (oracle): 0.9240. La exactitud de punta a punta (0.9022) no supera la del router, como debe ser.
+- La jerarquia gana 1.03 puntos sobre el plano en 10,000 imagenes de test. No calcule una prueba de significancia para esa diferencia.
+- El error del router es casi todo entre Upper-body y Lower/full-body (Dress confundido con prendas superiores). Un error de ruta no se corrige
+  despues. El especialista Upper-body (0.8525 con rutas verdaderas) es el eslabon mas debil.
+
+3. LA JERARQUIA NO REDUCE EL TIEMPO DE RESPUESTA EN ESTE PROBLEMA
+- Parametros activos: 113,281 en promedio contra 235,146 del plano. Aun asi, menos parametros no significo menos tiempo.
+- Razon principal (calculada a partir de las formas de las capas, no medida): el especialista Upper-body, que tiene menos parametros que el
+  plano (105,476), hace unas 1.12 millones de multiplicaciones-acumulaciones por imagen por sus convoluciones, contra unas 0.23 millones
+  de todo el MLP plano. Los parametros no miden el computo. Ademas el router va en serie antes del especialista, asi que cada imagen
+  paga router + especialista.
+- PyTorch emparejado, S_sistema = L_plano / L_jerarquia, batch 1: CPU 1 hilo 0.69 [0.65, 0.72]; CPU 4 hilos 0.44; CPU 8 hilos 0.40;
+  GPU 0.43 [0.42, 0.44]. La jerarquia es mas lenta en todas las configuraciones y en todos los lotes.
+- Con mi backend de CPU (1 hilo, batch 1) la mediana de la jerarquia es 1.90 veces mas rapida que la del plano propio [1.86, 1.92], pero la cola
+  empeora mucho: p95 0.10 y p99 0.07. La mediana engana porque la latencia es bimodal: las imagenes enrutadas
+  a Lower, Footwear o Bag (unas 60% en test) son muy baratas y las enrutadas a Upper-body (40.5%) pagan la convolucion completa. En CPU con 4 hilos la mediana ya es 0.88 (mas lenta),
+  y en GPU 0.41.
+- Con lotes de 64 y 256 la jerarquia es mas lenta que el plano en todos los casos medidos (S_sistema entre 0.04 y 0.30 comparando
+  sistemas del mismo tipo, PyTorch con PyTorch o propio con propio), porque el lote se reparte por grupos y el especialista convolucional domina.
+- La memoria no mejora: almacenamiento de checkpoints 935 KB contra 943 KB. En mi backend, el uso de memoria asignada es 4.2 MB (plano) contra
+  28.2 MB (jerarquia), por los buffers de activaciones de la convolucion dimensionados para el lote maximo de 256.
+
+4. MI IMPLEMENTACION CONTRA PYTORCH (S_backend = L_PyTorch emparejado / L_propio, mismo dispositivo, lote y estadistico)
+- Batch 1, CPU 1 hilo: plano 2.76 [2.75, 2.76] veces mas rapido; jerarquia 7.62 [7.26, 8.15] en mediana, pero con p95 0.81 y p99 0.92
+  (en la cola mi CPU es mas lenta que PyTorch porque mi convolucion es lenta).
+- Batch 1, GPU: plano 2.55 [2.50, 2.61]; jerarquia 2.43 [2.38, 2.49]. La ventaja viene de evitar la sobrecarga de PyTorch por operacion
+  (planes cuDNN y buffers preparados antes de medir, kernels propios, una sola sincronizacion por peticion).
+- Batch 64 y 256 en CPU: mi implementacion es mas lenta que PyTorch (0.32 a 0.46 con 1 hilo; 0.49 a 0.74 con 4 y 8 hilos). PyTorch usa
+  bibliotecas de GEMM y convolucion bien optimizadas, con reuso de cache y mosaicos que mi bucle didactico no tiene.
+- Batch 64 y 256 en GPU: mi implementacion es entre 2 y 3 veces mas rapida que PyTorch.
+- No usar un modelo mas pequeno como argumento de velocidad: un backend propio puede ganar en latencia de una imagen y perder en lotes.
+
+5. ABLACION DE LA CAPA DENSA 784->256 (results/p3/kernel_ablation.csv, mediana de 50 repeticiones)
+- Lote 256: escalar 31,220 us; SIMD 1 hilo 5,390 us (5.8x); OpenMP+SIMD con 4 hilos 1,407 us (22.2x, 73 GFLOP/s);
+  con 8 hilos 2,161 us (14.5x) y con 16 hilos 1,997 us (15.6x).
+- Lote 1: escalar 254 us; SIMD 41 us (6.2x); 4 hilos 12.6 us (20.1x); 8 hilos 30.4 us (8.4x); 16 hilos 3,253 us (0.08x, es decir, mucho peor).
+- La vectorizacion explica casi todo el avance con un hilo. Los hilos ayudan hasta 4 y luego el avance se detiene o retrocede: el costo de
+  crear/despertar hilos y sincronizar al final de cada ciclo parallel for es del mismo orden que el trabajo de una capa pequena
+  (Amdahl con una parte serial y sobrecosto por region paralela). La causa exacta de la caida con 8 y 16 hilos (nucleos eficientes/SMT del
+  i7-13620H, oversubscripcion dentro de Docker) no la verifique con contadores.
+- En una corrida anterior del mismo microbenchmark el escalar midio 127 us en lugar de 254 us: la variacion entre corridas puede ser de 2x
+  en estas escalas, por lo que las razones de la ablacion son indicativas, no precisas.
+- La vectorizacion se confirma con el reporte del compilador (results/p3/vectorization_report.txt: bucles de la capa densa vectorizados con
+  vectores de 32 bytes, AVX2). La version escalar se compila con -fno-tree-vectorize. No presento evidencia de paralelismo a nivel de
+  instruccion (superescalar) por no haber usado perf ni ensamblador, asi que no afirmo nada sobre eso.
+
+6. MPI (corrida valida; ver nota de la seccion 8)
+- Un rango frente a varios, 1 hilo por rango, CPU, batch 1: mediana 14.1 us (P=1), 16.8 us (P=2), 22.5 us (P=4). La latencia de una sola
+  peticion NO baja con mas rangos, SL(2)=0.84 y SL(4)=0.63, porque el router esta en la ruta critica y se suma un salto de comunicacion.
+  Esto es lo esperado: mas especialistas pueden subir el rendimiento pero no acortan la ruta critica de una peticion.
+- Rendimiento con batch 256 en CPU: S(2)=1.01 y S(4)=1.01 (eficiencia 0.50 y 0.25). El desglose por rango lo explica: el rango del
+  especialista Upper-body trabaja 49 ms por peticion, casi todo el tiempo del caso de un solo rango (50 ms), y los demas especialistas
+  esperan (idle de unos 50 ms). La fraccion serial es casi todo el tiempo, asi que la ley de Amdahl limita la aceleracion a ~1.0x. El
+  desbalance de carga entre grupos es el limite, no la comunicacion (comunicacion por peticion de decenas de microsegundos).
+- GPU (todos los rangos comparten una sola GPU, esto es un experimento de contencion y no escalamiento multi-GPU): batch 1 empeora
+  de 311 us a 435 us (P=2) y 475 us (P=4); batch 256, S(4)=1.08 [1.03, 1.14], eficiencia 0.27.
+- La version mpi4py+PyTorch escala peor que la propia: en CPU batch 1 la latencia sube de 113 us (P=1) a 311 us (P=2) y 430 us (P=4); con
+  batch 256 la aceleracion es menor que 1 (0.87 y 0.92). S_backend con MPI en CPU batch 1 es de 8 a 19 veces a favor de mi implementacion
+  (la sobrecarga de Python y mpi4py domina mensajes pequenos); con batch 256 en CPU PyTorch gana (0.35 a 0.41); en GPU la mia gana (2.3 a 3.5).
+
+7. RECOMENDACION DE DISENO
+- Para este conjunto de datos y este hardware el modelo plano es mejor o igual que la jerarquia en latencia y casi igual en memoria; la
+  jerarquia solo aporta una mejora de exactitud de 1.03 puntos. Una jerarquia solo tendria sentido si los especialistas fueran mucho mas
+  baratos en computo (no solo en parametros), si se enrutara a especialistas livianos para la mayoria de las imagenes, o si hubiera
+  suficiente trabajo concurrente para ocultar el router.
+- Para respuesta de una sola imagen, lo que realmente reduce el tiempo es quitar la sobrecarga de ejecucion (planes y buffers preparados,
+  pocos lanzamientos, una sola sincronizacion), no repartir el modelo.
+
+8. LIMITACIONES Y ADVERTENCIAS (leer antes de citar un numero)
+- Primera corrida de MPI invalida: usaba OMP_PROC_BIND=close, que fija el hilo de cada rango al mismo nucleo y los hace turnarse. Con P=4
+  daba 6.6 ms en lugar de 19 us. Se corrigio (sin OMP_PROC_BIND y con mpirun --bind-to core) y se repitio toda la etapa MPI; solo
+  las tablas regeneradas son validas. Los benchmarks no-MPI no se vieron afectados.
+- Entorno: Docker sobre WSL2 en una laptop (i7-13620H, 16 hilos logicos, RTX 3050 6GB), sin control del governor de CPU y sin garantia de
+  maquina en reposo. Los numeros de las Partes 1 y 2 (PyTorch en Windows nativo) no son comparables con los de la Parte 3 (contenedor);
+  todas las razones de la Parte 3 usan PyTorch dentro del mismo contenedor.
+- Hardware de GPU compartido: los rangos MPI con GPU miden contencion, no escalamiento. Solo un nodo.
+- Medianas contra colas: la latencia de la jerarquia es bimodal; reporte siempre mediana, p95 y p99.
+- No se hizo: prueba de peticiones concurrentes con politica de llegada, TF32 o precision mixta, particiones hibridas CPU-GPU, P=3 en
+  benchmarks (solo en verificacion), evidencia superescalar con perf o ensamblador, ni la demostracion en vivo. El reporte tecnico y el
+  diagrama etiquetado del sistema tampoco estan incluidos en este archivo.
+- La exactitud de test se evaluo una sola vez con el diseno ya congelado; el split estratificado 50k/10k y las semillas estan en
+  results/split_indices.json y src/common.py.
